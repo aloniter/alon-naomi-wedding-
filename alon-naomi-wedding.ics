@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OpenAI//Wedding Calendar Invite//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alon-naomi-wedding-20260904@openai
+DTSTAMP:20260322T090000Z
+DTSTART;TZID=Asia/Jerusalem:20260904T120000
+DTEND;TZID=Asia/Jerusalem:20260904T230000
+SUMMARY:חתונת אלון ונעמי | Alon & Naomi Wedding
+LOCATION:Kahi Event Resort, Emek Hefer, Israel
+DESCRIPTION:חתונת אלון ונעמי \n\n4.9.2026 \n12:00-23:00 \n\nניווט: https://www.google.com/maps/place/Kahi+event+resort/@32.396926,34.8917778,17z/data=!3m1!4b1!4m6!3m5!1s0x151d13033a84885b:0x17b2458214462cd4!8m2!3d32.396926!4d34.8943527!16s%2Fg%2F11q26bfm9p?entry=ttu
+URL:https://www.google.com/maps/place/Kahi+event+resort/@32.396926,34.8917778,17z/data=!3m1!4b1!4m6!3m5!1s0x151d13033a84885b:0x17b2458214462cd4!8m2!3d32.396926!4d34.8943527!16s%2Fg%2F11q26bfm9p?entry=ttu
+END:VEVENT
+END:VCALENDAR
